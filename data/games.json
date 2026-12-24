@@ -206,5 +206,32 @@
         "url": "game.html#id=ttg",
         "appStore": "https://apps.apple.com/us/app/tap-tap-go-escape-puzzle/id6789107216",
         "playStore": "https://play.google.com/store/apps/details?id=com.spill.taptapgo.arrows.puzzle.games"
+    },
+    {
+        "id": "cwa",
+        "title": "Cozy Word Association",
+        "title_part1": "Cozy Word Association",
+        "title_part2": "",
+        "breadcrumb": "Cozy Word Association",
+        "live": true,
+        "description": "Get ready for a cozy word connecting game with Cozy Word Association. Discover how words are connected, find hidden relationships, and challenge your thinking in this relaxing and engaging word puzzle game. People who like organizational games and logic puzzles, this is the game for you. Designed for all ages and purposes, Whether you are looking for a game to relax or a game to sharpen your mind, Cozy Word Associations covers all your needs.",
+        "how_to_play": [
+            "Read the given words and clues.",
+            "Think about how different words are related.",
+            "Find the common theme between words.",
+            "Solve each puzzle and discover new associations.",
+            "Challenge yourself with harder and harder levels with expert difficulty."
+        ],
+        "key_features": [
+            "Make Word Connections.",
+            "Challenge Your Thinking.",
+            "Discover Hidden Links.",
+            "Keep Your Brain Active."
+        ],
+        "feature_graphic": "images/fg_cwa.png",
+        "icon": "images/cwa.png",
+        "url": "game.html#id=cwa",
+        "appStore": "https://apps.apple.com/us/app/cozy-word-association-connect/id6845507743",
+        "playStore": "https://play.google.com/store/apps/details?id=com.spill.cozy.word.associations.connections.puzzle"
     }
 ]
