@@ -233,5 +233,32 @@
         "url": "game.html#id=cwa",
         "appStore": "https://apps.apple.com/us/app/cozy-word-association-connect/id6845507743",
         "playStore": "https://play.google.com/store/apps/details?id=com.spill.cozy.word.associations.connections.puzzle"
+    },
+    {
+        "id": "ctu",
+        "title": "Cozy Tidy Up!",
+        "title_part1": "Cozy",
+        "title_part2": "Tidy Up!",
+        "breadcrumb": "Cozy Tidy Up",
+        "live": false,
+        "description": "Turn messy rooms into cozy spaces! Cozy Tidy Up! is a relaxing sorting puzzle game. Explore cluttered rooms, find matching items and pack them into the right boxes until everything is neat again.",
+        "how_to_play": [
+            "Look around the room and find the items each box needs.",
+            "Tap an item to pack it into its matching box.",
+            "Clear the items on top to reach the ones underneath.",
+            "Watch your tray: items without a matching box wait there, so don't let it fill up.",
+            "Pack everything away to finish the room."
+        ],
+        "key_features": [
+            "Cozy, beautifully illustrated rooms to tidy.",
+            "Satisfying sorting and matching puzzles.",
+            "Helpful boosters for tricky rooms.",
+            "Daily tasks and rewards."
+        ],
+        "feature_graphic": "images/fg_ctu.png",
+        "icon": "images/ctu.png",
+        "url": "game.html#id=ctu",
+        "appStore": "https://apps.apple.com/us/app/cozy-tidy-up/id6847468030",
+        "playStore": "https://play.google.com/store/apps/details?id=com.spill.cozy.tidy.room.sort.game.puzzle"
     }
 ]
